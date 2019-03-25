@@ -30,13 +30,14 @@ I've used this article to get started https://d1.awsstatic.com/Projects/P5505030
 - `sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins.io/redhat-stable/jenkins.repo`
 - `sudo rpm --import http://pkg.jenkins.io/redhat-stable/jenkins.io.key`
 - `sudo yum install jenkins`
-- `sudo service jenkins start`
+- `sudo service jenkins restart`
 
 ### 4. Install Docker - used for docker build/push:
 - `sudo yum install docker`
 - `sudo service docker start`
 - `sudo usermod -a -G docker jenkins`
-- `sudo usermod -a -G docker jenkins`
+- `sudo service jenkins start
+`
 
 ### 5. Install Git - used for cloning git repository:
 - `sudo yum install git`
